@@ -1,0 +1,269 @@
+:root {
+  --main: #29212B;
+  --menu: #17131B;
+  --accent: #D95D59;
+  --bg: #F5F0EB;
+  --text: #29212B;
+  --muted: #716873;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 8%;
+  background: var(--main);
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  color: var(--accent);
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.header h1 {
+  font-size: 27px;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  color: #D8CDD8;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Меню */
+.menu {
+  background: var(--menu);
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0 8%;
+}
+
+.menu a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.menu a:hover,
+.menu a.active {
+  background: var(--accent);
+  color: white;
+}
+
+/* Основний вміст */
+.content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.hero {
+  max-width: 760px;
+  margin: 0 auto 72px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.hero h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.intro {
+  color: var(--muted);
+  font-size: 17px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 30px;
+  background: var(--accent);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--main);
+  transform: translateY(-3px);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+}
+
+/* Картки */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  position: relative;
+  background: white;
+  padding: 30px 26px;
+  border-radius: 18px;
+  border-bottom: 4px solid var(--accent);
+  box-shadow: 0 8px 24px rgba(41, 33, 43, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(41, 33, 43, 0.14);
+}
+
+.card-number {
+  color: #B8AEB8;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.card-icon {
+  color: var(--accent);
+  font-size: 30px;
+  margin: 18px 0 10px;
+}
+
+.card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* Цитата */
+.quote {
+  margin-top: 70px;
+  padding: 38px 20px;
+  text-align: center;
+  background: #E9DFDA;
+  border-radius: 18px;
+}
+
+.quote p {
+  font-size: 25px;
+  font-style: italic;
+}
+
+.quote span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+/* Підвал */
+.footer {
+  text-align: center;
+  padding: 34px 20px;
+  background: var(--main);
+  color: #D8CDD8;
+  font-family: Arial, sans-serif;
+}
+
+.footer-title {
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.copyright {
+  margin-top: 18px;
+  color: #A99EAA;
+  font-size: 12px;
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 700px) {
+  .header {
+    padding: 20px 6%;
+  }
+
+  .header h1 {
+    font-size: 21px;
+  }
+
+  .menu ul {
+    padding: 0 3%;
+  }
+
+  .menu a {
+    padding: 12px 13px;
+  }
+
+  .content {
+    padding: 44px 18px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    margin-bottom: 54px;
+  }
+}
